@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası - Ortalama Hız Tespiti PRO</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f7f9; }
+        .container { background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1 { color: #0f172a; border-bottom: 2px solid #38bdf8; padding-bottom: 10px; }
+        h2 { color: #1e293b; margin-top: 30px; border-left: 4px solid #38bdf8; padding-left: 10px; }
+        p { margin-bottom: 15px; }
+        .highlight { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 15px; margin: 20px 0; font-weight: 500; }
+        footer { margin-top: 50px; text-align: center; font-size: 0.9em; color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gizlilik Politikası</h1>
+        <p><strong>Son Güncelleme:</strong> 24.05.2024</p>
+        
+        <p><strong>Fatih Acar Medya</strong> ("biz", "tarafımız") olarak, <strong>Ortalama Hız Tespiti PRO</strong> ("Uygulama") kullanıcılarının gizliliğine en üst düzeyde önem veriyoruz. Bu politika, uygulamamızın hangi verileri topladığını ve bu verileri nasıl kullandığını açıklamaktadır.</p>
+
+        <h2>1. Toplanan Veriler ve Kullanım Amacı</h2>
+        <p>Uygulamamızın temel işlevi olan hız takibi ve hız koridoru hesaplamalarını gerçekleştirebilmek için aşağıdaki verilere erişim sağlanır:</p>
+        <ul>
+            <li><strong>Hassas Konum Verileri (GPS):</strong> Anlık hızınızı belirlemek, kat edilen mesafeyi ölçmek ve hız koridoru hesaplamalarını yapmak için kullanılır.</li>
+            <li><strong>Aktivite Tanıma:</strong> Sürüşe başladığınızı otomatik algılamak ve istatistikleri başlatmak için kullanılır.</li>
+        </ul>
+
+        <div class="highlight">
+            <h2>2. Arka Plan Konum Erişimi</h2>
+            <p>Uygulama, "Hız Koridoru" ve "Ortalama Hız Takibi" özelliklerini kesintisiz sunabilmek için <strong>uygulama kapalıyken veya arka plandayken de</strong> konum verilerinize erişir.</p>
+            <p>Bu, kullanıcı başka bir navigasyon uygulamasına geçtiğinde veya ekranı kapattığında takibin kopmaması ve doğru ortalama hız verisinin sunulabilmesi için zorunludur. Bu veriler hiçbir sunucuya aktarılmaz, sadece o anki sürüş hesaplaması için anlık olarak işlenir.</p>
+        </div>
+
+        <h2>3. Veri Güvenliği ve Paylaşımı</h2>
+        <p>Gizliliğiniz bizim için önceliklidir:</p>
+        <ul>
+            <li><strong>Yerel Depolama:</strong> Tüm sürüş verileri ve konum bilgileri sadece kullanıcının cihazında (yerel hafızada) tutulur.</li>
+            <li><strong>Paylaşım Yok:</strong> Verileriniz asla üçüncü şahıslara satılmaz, reklam ağlarıyla paylaşılmaz veya harici bulut sunucularına aktarılmaz.</li>
+            <li><strong>Kullanıcı Kontrolü:</strong> Kullanıcı dilediği zaman uygulama üzerinden geçmiş verilerini silebilir veya cihaz ayarlarından izinleri geri çekebilir.</li>
+        </ul>
+
+        <h2>4. Üçüncü Taraf Hizmetleri</h2>
+        <p>Uygulama, Google Play Hizmetleri'ni kullanmaktadır. Bu hizmetlerin gizlilik politikalarına şuradan ulaşabilirsiniz: <a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a>.</p>
+
+        <h2>5. İletişim</h2>
+        <p>Bu gizlilik politikası hakkında sorularınız veya önerileriniz varsa, lütfen bizimle iletişime geçmekten çekinmeyin:</p>
+        <p>
+            <strong>Geliştirici:</strong> Fatih Acar Medya<br>
+            <strong>E-posta:</strong> <a href="mailto:fatihacarmedya@gmail.com">fatihacarmedya@gmail.com</a>
+        </p>
+
+        <footer>
+            &copy; 2024 Fatih Acar Medya - Tüm Hakları Saklıdır.
+        </footer>
+    </div>
+</body>
+</html>
